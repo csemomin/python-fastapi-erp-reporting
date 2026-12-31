@@ -1,0 +1,5 @@
+sku,warehouse,movement_type,quantity,unit_cost,occurred_on,source_ref
+BLT-0850,DOCK,receipt,5,9.65,2026-12-20,GR-9001
+UNKNOWN,DOCK,receipt,5,9.65,2026-12-20,GR-9002
+BLT-0850,DOCK,receipt,-1,9.65,not-a-date,GR-9003
+BLT-0850,MISSING,issue,1,9.65,2026-12-21,GR-9004

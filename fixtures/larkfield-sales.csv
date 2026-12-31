@@ -1,0 +1,3 @@
+sku,warehouse,quantity,sold_on,invoice_ref
+BLT-0850,DOCK,12,2026-12-10,INV-4001
+WSH-0088,DOCK,8,2026-12-10,INV-4002

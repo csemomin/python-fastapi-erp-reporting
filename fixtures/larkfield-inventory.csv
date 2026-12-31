@@ -1,0 +1,7 @@
+sku,warehouse,movement_type,quantity,unit_cost,occurred_on,source_ref
+BLT-0850,DOCK,receipt,80,9.65,2026-12-02,GR-1001
+WSH-0088,DOCK,receipt,80,2.10,2026-12-02,GR-1002
+ANC-0010,DOCK,receipt,110,4.55,2026-12-02,GR-1003
+BLT-0850,DOCK,issue,12,9.65,2026-12-10,ISS-2001
+WSH-0088,DOCK,issue,10,2.10,2026-12-10,ISS-2002
+ANC-0010,MAIN,adjustment,-3,4.55,2026-12-15,ADJ-3001
